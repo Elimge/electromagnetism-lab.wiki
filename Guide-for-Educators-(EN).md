@@ -26,7 +26,8 @@ This virtual lab is a powerful tool for teaching electromagnetism concepts that 
 
 ### Potential Student Exercises
 
-1.  "In the Straight Wire scenario, if the current is -5A, which way does the magnetic field point at position (2, 0, 0)?"
-2.  "For the Circular Loop, at what point along its central axis is the magnetic field strongest?"
-3.  "In the Solenoid, what happens to the magnitude of the field inside if you double the current?"
-4.  "Explore all three scenarios. Which one generates the most uniform magnetic field in a region of space?"
+1.  "In the Straight Wire scenario, if the current is **negative** (e.g., -5A), which way does the magnetic field point if you place the measurement sphere **to the right** of the wire?"
+2.  "In the Straight Wire scenario, notice the arrow's direction when the sphere is on the right side of the wire. Now, move the sphere to the left side. How does the direction change? What does this tell you about the shape of the magnetic field?"
+3.  "For the Circular Loop, at what point along its central axis is the magnetic field strongest?"
+4.  "In the Solenoid, what happens to the magnitude of the field inside if you double the current?"
+5.  "Explore all three scenarios. Which one generates the most uniform magnetic field in a region of space?"
