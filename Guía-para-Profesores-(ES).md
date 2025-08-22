@@ -26,7 +26,8 @@ Este laboratorio virtual es una herramienta poderosa para la enseñanza de conce
 
 ### Posibles Ejercicios para Estudiantes
 
-1.  "En el escenario del Cable Recto, si la corriente es -5A, ¿hacia dónde apunta el campo magnético en el punto (2, 0, 0)?"
-2.  "Para la Espira Circular, ¿en qué punto a lo largo de su eje central es más intenso el campo magnético?"
-3.  "En el Solenoide, ¿qué ocurre con la magnitud del campo en el interior si duplicas el valor de la corriente?"
-4.  "Explora los tres escenarios. ¿Cuál de ellos genera el campo magnético más uniforme en una región del espacio?"
+1.  "En el escenario del Cable Recto, si la corriente es **negativa** (por ejemplo, -5A), ¿hacia dónde apunta el campo magnético si colocas la esfera de medición **a la derecha** del cable?"
+2.  "En el escenario del Cable Recto, observa la dirección de la flecha cuando la esfera está a la derecha del cable. Ahora, mueve la esfera hacia la izquierda. ¿Cómo cambia la dirección? ¿Qué te dice esto sobre la forma del campo magnético?"
+3.  "Para la Espira Circular, ¿en qué punto a lo largo de su eje central es más intenso el campo magnético?"
+4.  "En el Solenoide, ¿qué ocurre con la magnitud del campo en el interior si duplicas el valor de la corriente?"
+5.  "Explora los tres escenarios. ¿Cuál de ellos genera el campo magnético más uniforme en una región del espacio?"
