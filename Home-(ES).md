@@ -1,4 +1,4 @@
-
+_View this page in [English](Home-(EN))_
 
 ¡Bienvenido/a a la Wiki del Laboratorio Virtual de Electromagnetismo!
 
