@@ -19,7 +19,7 @@ Where:
 *   `I` is the current in the conductor.
 *   `dl` is a vector representing an infinitesimal portion of the conductor, pointing in the direction of the current.
 *   `r̂` is the unit vector pointing from the segment `dl` to the point `P` where the field is being measured.
-*   `r` is the distance from `d**l**` to point `P`.
+*   `r` is the distance from `dl` to point `P`.
 
 To get the total magnetic field (**B**) at point `P`, one must sum (integrate) the contributions from all current segments along the entire conductor. The functions in the `src/lib/physics/biotSavart.ts` file are the results of solving this integral for the specific geometries (wire, loop).
 
