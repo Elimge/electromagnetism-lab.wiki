@@ -9,5 +9,5 @@ Aquí encontrarás guías detalladas sobre cómo utilizar la simulación, sugere
 ### Índice de Contenidos
 
 *   **_[Guía de Uso para Estudiantes](Guía-de-Uso-para-Estudiantes-(ES))_**: Aprende a manejar la interfaz y a interactuar con las simulaciones.
-*   **[[Guía para Profesores]]**: Descubre cómo integrar esta herramienta en el aula y qué conceptos clave puedes demostrar.
+*   **_[Guía para Profesores](Guía-para-profesores-(ES))_**: Descubre cómo integrar esta herramienta en el aula y qué conceptos clave puedes demostrar.
 *   **[[Fundamento Teórico]]**: Profundiza en las leyes de Biot-Savart y Ampere que gobiernan el comportamiento de los campos magnéticos.
