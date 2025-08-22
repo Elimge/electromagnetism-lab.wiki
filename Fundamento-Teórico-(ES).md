@@ -19,7 +19,7 @@ Donde:
 *   `I` es la corriente en el conductor.
 *   `dl` es un vector que representa una porción infinitesimal del conductor, apuntando en la dirección de la corriente.
 *   `r̂` es el vector unitario que apunta desde el segmento `dl` hacia el punto `P` donde se mide el campo.
-*   `r` es la distancia desde `d**l**` hasta el punto `P`.
+*   `r` es la distancia desde `dl` hasta el punto `P`.
 
 Para obtener el campo magnético total (B) en el punto `P`, es necesario sumar (integrar) las contribuciones de todos los segmentos de corriente a lo largo de todo el conductor. Las funciones en el archivo `src/lib/physics/biotSavart.ts` son el resultado de resolver esta integral para geometrías específicas (cable, espira).
 
