@@ -6,7 +6,7 @@ This guide will teach you how to navigate and use all the features of the Virtua
 
 ### The Interface
 
-The application is divided into three main areas. *(It's recommended to add a screenshot of your app here and annotate each part).*
+The application is divided into three main areas. 
 
 1.  **Header**: At the top, you will find the application title and navigation links to switch between the `Simulation`, `Theory`, and `About` pages.
 2.  **Controls Panel**: Located in the top-left corner (on the desktop version), this panel contains all the interactive controls to modify the simulation.
