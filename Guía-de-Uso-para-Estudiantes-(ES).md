@@ -6,7 +6,7 @@ Esta guía te enseñará a navegar y utilizar todas las funcionalidades del Labo
 
 ### La Interfaz
 
-La aplicación se divide en tres áreas principales. Te recomendamos tener una captura de pantalla de tu aplicación aquí y anotar cada parte.
+La aplicación se divide en tres áreas principales.
 
 1.  **Header (Cabecera)**: En la parte superior, encontrarás el título de la aplicación y los enlaces de navegación para cambiar entre la `Simulación`, la `Teoría` y la página `Acerca de`.
 2.  **Panel de Controles**: Ubicado en la esquina superior izquierda (en la versión de escritorio), este panel contiene todos los controles interactivos para modificar la simulación.
