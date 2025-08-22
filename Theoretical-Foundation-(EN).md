@@ -23,8 +23,6 @@ Where:
 
 To get the total magnetic field (**B**) at point `P`, one must sum (integrate) the contributions from all current segments along the entire conductor. The functions in the `src/lib/physics/biotSavart.ts` file are the results of solving this integral for the specific geometries (wire, loop).
 
-*(Recommendation: Add a diagram here showing the `d**l**`, `**r**`, and `d**B**` vectors for clarity).*
-
 ### Ampere's Law
 
 Ampere's Law is another fundamental law that relates the circulation of a magnetic field around a closed loop to the net electric current passing through the area enclosed by that loop.
@@ -40,5 +38,3 @@ Where:
 *   `I_enc` is the total electric current enclosed by the loop.
 
 While the Biot-Savart Law is always valid, Ampere's Law is especially useful for calculating the magnetic field in situations with a high degree of symmetry, such as an **infinite straight wire** and the interior of an **ideal solenoid**, as it greatly simplifies the calculations.
-
-*(Recommendation: Add diagrams of an Amperian loop around a wire and inside a solenoid).*
