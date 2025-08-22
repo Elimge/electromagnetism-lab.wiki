@@ -34,7 +34,7 @@ The law is expressed mathematically as:
 </div>
 
 Where:
-*   `∮ **B** ⋅ d**l**` is the line integral of the magnetic field along a closed path (known as an "Amperian loop").
+*   `∮ B ⋅ dl` is the line integral of the magnetic field along a closed path (known as an "Amperian loop").
 *   `I_enc` is the total electric current enclosed by the loop.
 
 While the Biot-Savart Law is always valid, Ampere's Law is especially useful for calculating the magnetic field in situations with a high degree of symmetry, such as an **infinite straight wire** and the interior of an **ideal solenoid**, as it greatly simplifies the calculations.
