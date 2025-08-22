@@ -1,5 +1,7 @@
 _View this page in [English](Home-(EN))_
 
+---
+
 ¡Bienvenido/a a la Wiki del Laboratorio Virtual de Electromagnetismo!
 
 Esta Wiki sirve como el manual de usuario completo para la aplicación, diseñada para ayudar tanto a estudiantes que deseen visualizar conceptos de física como a educadores que busquen una herramienta interactiva para sus clases.
