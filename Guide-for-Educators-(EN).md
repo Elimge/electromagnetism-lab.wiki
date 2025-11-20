@@ -1,4 +1,4 @@
-_Ver esta página em [English](Guide-for-Educators-(EN))_
+_View this page in [Español](Guía-para-Profesores-(ES))_
 
 ---
 
